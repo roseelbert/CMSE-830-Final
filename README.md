@@ -13,16 +13,6 @@ midterm link: https://cmse-830-midterm-sbzmpkxlgt6ldnskdbcatx.streamlit.app/
 (effect size, number of treatments, time points, correlation between measurements, subsampling,
 blocking) drive that number, and what do real horticulture data say about the inputs?
 
-## What is new since the midterm
-
-| Addition | Where in the app | Method | Validation |
-|---|---|---|---|
-| Design regression | ③ Compare designs | log *n* ~ log f + ρ + log k + m over 2,700 designs | 75/25 train/test split; effect-size coefficient vs. theory (−2) |
-| Freshness score | ④ Postharvest example | PCA on standardized rep × day means of six measures | Scree plot; leave-one-unit-out stability |
-| RCBD analysis of UV herb propagation | ⑤ RCBD example | treatment + block model, estimated marginal means, Tukey letters | Reproduces the original R output for 78 of 93 tables |
-| Blocking efficiency | ⑤ RCBD example | Relative efficiency, RCBD vs. no blocks | 70 cultivar × response cases |
-| Data checks and EDA | Elbert_Final.ipynb | Missing values, duplicates, reshaping, distributions, correlations | — |
-
 ## Repository structure
 
 ```
