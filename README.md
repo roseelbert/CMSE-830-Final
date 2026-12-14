@@ -5,6 +5,7 @@ see which design choices drive the required sample size, and better plan repeate
 randomized complete block (RCBD) experiments to discern intended effects.
 
 final link: https://cmse-830-final-kl2q5p49qpbwvarl3rhnys.streamlit.app/
+
 midterm link: https://cmse-830-midterm-sbzmpkxlgt6ldnskdbcatx.streamlit.app/
 
 **Author:** Rose Elbert, Michigan State University · CMSE 830 Final Project, Fall 2026
