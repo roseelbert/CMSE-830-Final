@@ -37,7 +37,7 @@ CMSE-830-Midterm/
 ├── design_grid.csv            # n needed for 80% power, 2,700 designs
 ├── rm_power_validation.csv    # analytic vs. simulated power
 └── notebooks/
-    └── Elbert_Midterm.ipynb   # midterm notebook
+    └── Elbert_Final.ipynb   # Final notebook
 ```
 
 ## How to run
