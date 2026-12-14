@@ -1,6 +1,6 @@
 [theme]
-base = "light"
-primaryColor = "#C2187F"             # magenta: sliders, buttons, selected tab
-backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#FCE4F0" # light pink: sidebar, input boxes
-textColor = "#0B3D2E"                # dark green text
+base = "dark"
+primaryColor = "#FF4FA3"             # bright pink: sliders, buttons, focus
+backgroundColor = "#0B2A20"          # dark green background
+secondaryBackgroundColor = "#14402F" # lighter green: sidebar, input boxes, tables
+textColor = "#FFFFFF"                # white text
