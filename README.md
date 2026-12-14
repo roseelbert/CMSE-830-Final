@@ -32,7 +32,7 @@ CMSE-830-Midterm/
 
 ```bash
 pip install -r requirements.txt
-streamlit run app2.py
+streamlit run app.py
 ```
 
 ## Data
