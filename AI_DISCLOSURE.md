@@ -1,32 +1,9 @@
-# AI-use disclosure — CMSE 830 Final Project (Rose Elbert)
+Claude (Anthropic) was used for coding support: Relative efficency of blocking calculations, the PCA and design-regression help, Streamlit layout, and this notebook's code cells. Outputs were checked by reproducing the original R results, checking the power formula against simulation and the log f coefficient against theory. Interpretation cells, edits to code, conception, and the written report are my own.
 
-**Tool:** Claude (Anthropic), Claude Opus model, via claude.ai.
-
-## Where AI was used (code and implementation only)
-| Task | Representative prompt / purpose |
-|---|---|
-| Streamlit app layout, the RCBD tab, the design regression and PCA sections | "Add an RCBD tab with emmeans and Tukey letters"; "put the PCA into repeated measures"; "simplify the analysis" |
-| Translating the R RCBD workflow (`lm`, `emmeans`, `cld`) into Python (`rcbd.py`) | "Can you recreate this R script in Python?" |
-| PCA and design-regression helper code (`freshness.py`, `design_regression.py`, `design_reg.py`) | implementing the instructor's suggestions from midterm feedback |
-| Notebook code cells, README structure, requirements.txt | organizing the repository |
-
-## How the output was checked
-- **RCBD:** Python results compared row by row with the original R output stored in
-  `data/raw/uv_prop_data.xlsx`: 78 of 93 tables match exactly (means, CIs, df, letters). Each of the
-  15 mismatches was traced to a spreadsheet error or a later data edit.
-- **Power formula:** checked against Monte Carlo simulation (144 designs) and in R (midterm).
-- **Design regression:** log f coefficient checked against the theoretical value (−2); performance
-  checked on held-out designs.
-- **PCA:** checked loadings for stability (leave one unit out).
-- Ran every tab and widget combination of the app to check for errors.
-
-## What I changed, corrected or decided
-[Fill in: e.g., chose which analyses to include, the decision to average to experimental units
-because each measure used different plants, which treatments/levels to compare, wording in the app,
-anything you rejected or fixed.]
-
-## My own contribution
-[Fill in: the project question and audience, collection of both datasets, original R analysis,
-design and interpretation decisions, the written report and presentation.]
-
-The written report, presentation and demo narration were written by me without generative AI.
+the AI tool and version, when known; Claude Opus 5.5
+where AI was used in the project; Coding support, README formatting, & Streamlit interface
+representative prompts or purposes; Assistance with development of code blocks to perform analysis and validation of midterm examples.
+which code, interface, or implementation tasks were assisted by AI; PCA development, RCBD RE coding, RCBD translation from R studio into python, streamlit interface and updates to midterm streamlit interface.
+how AI-generated code or suggestions were checked or verified; Work was verified by validating values against emmeans I previously coded for in R for the UV propagation datasets and the postharvest dataset. Power formulas were validated above, and I read documentation for all unfamiliar formulas and code.
+what you changed, corrected, or rejected: I rejected every suggestion that wasn't my original idea, I rejected some incorrect analysis for the RCBD project, and rejected anything that was overly complicated for the project. I corrected a few of the formulas above, and changed a lot of the design of the app to increase usability. I changed the work flow around a few times until I was satisfied with the app's start to finish.
+your own contribution to the final project: conception, interpretation, some of the coding and edits to nearly all code, design, my own datasets, and validation.
